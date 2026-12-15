@@ -74,3 +74,4 @@ They are stored as JSON files in `%APPDATA%\Otoy\Octane\settings`. Back up that 
 Otoy, OctaneRender, and Octane are trademarks of Otoy, Inc. This page describes the Windows build of Otoy Octanerender 2025 and is not an official Otoy publication. NVIDIA, CUDA, and OptiX are trademarks of NVIDIA Corporation.
 
 <!-- m:32510f61df -->
+
